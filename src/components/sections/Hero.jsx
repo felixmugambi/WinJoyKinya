@@ -149,6 +149,7 @@ export default function Hero() {
           </div>
         </div>
 
+
         <motion.div
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}

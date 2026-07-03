@@ -28,7 +28,6 @@ export default function App() {
         <Hero />
         <About />
         <SkillsDashboard />
-        <Testimonials />
         <Contact />
       </main>
       <Footer />
